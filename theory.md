@@ -89,6 +89,13 @@ dev_dependencies:
 
 * Regla clave: domain es el núcleo; no importa http, drift ni widgets de Flutter, y fija el estándar para que las demás capas se adapten después.
 
+# Control of erros in DB
+
+El delete me ayuda a que si hubo una creacion anterior o se haya roto, elimine la version anterior y me genera uno nuevo 
+
+```
+dart run build_runner build --delete-conflicting-outputs
+```
 
 # Others:
 * Así que sí: domain fija el estándar de cómo se llaman las cosas, data mete la lógica con @override y presentation solo consume ese estándar.
