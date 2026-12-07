@@ -2,30 +2,34 @@
 ```
 lib/
 ├── main.dart
+│
 ├── domain/
 │   ├── entities/
-│   │   └── user_entity.dart
+│   │   └── product_entity.dart
 │   └── repositories/
-│       └── user_repository.dart
+│       └── product_repository.dart
+│
 ├── data/
+│   ├── models/
+│   │   └── product_dto.dart
 │   ├── datasources/
+│   │   ├── remote/
+│   │   │   └── product_remote_datasource.dart
 │   │   └── local/
 │   │       ├── app_database.dart
-│   │       └── app_database.g.dart   <-- Se generará luego con build_runner
-│   ├── mappers/
-│   │   └── user_mapper.dart
+│   │       └── app_database.g.dart        <-- Generado con build_runner
 │   └── repositories/
-│       └── user_repository_impl.dart
+│       └── product_repository_impl.dart
+│
 └── presentation/
-    ├── navigation/
-    │   └── app_routes.dart
     ├── providers/
-    │   └── user_provider.dart
-    └── pages/
-        ├── home_page.dart
-        ├── user_list_page.dart
-        └── new_user_page.dart
-
+    │   └── product_provider.dart
+    ├── pages/
+    │   ├── product_list_page.dart
+    │   └── product_detail_page.dart
+    └── widgets/
+        ├── product_card.dart
+        └── category_filter_bar.dart
 
 ```
 
