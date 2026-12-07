@@ -72,6 +72,7 @@ dev_dependencies:
   # this works with terminal
   build_runner: ^2.15.1
 
+  # this is by default 
   flutter_lints: ^4.0.0
 ```
 
