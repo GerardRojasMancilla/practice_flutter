@@ -89,6 +89,9 @@ dev_dependencies:
 
 * Regla clave: domain es el núcleo; no importa http, drift ni widgets de Flutter, y fija el estándar para que las demás capas se adapten después.
 
+# Data
+models -> datasources -> repositories
+
 # Control of erros in DB
 
 El delete me ayuda a que si hubo una creacion anterior o se haya roto, elimine la version anterior y me genera uno nuevo 
