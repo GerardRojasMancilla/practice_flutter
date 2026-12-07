@@ -42,14 +42,20 @@ dependencies:
   drift_flutter: ^0.3.1
 
   # Obtiene directorios de la app en Android (como el directorio de documentos)
+  # this is how the file works in differents O.S
   path_provider: ^2.1.6
 
   # Une rutas de archivos de forma segura
+  # this is how the file works in differents O.S
   path: ^1.9.1
 
   # Manejo de estado e inyección de dependencias en el árbol de widgets
+  # Manage states and dependency injection
   provider: ^6.1.5+1
 
+  # To use networking
+  http: ^1.6.0
+  # this is by default 
   cupertino_icons: ^1.0.8
 ```
 
@@ -59,9 +65,11 @@ dev_dependencies:
     sdk: flutter
 
   # Generador de código de Drift (tablas, queries y Companions)
+  # Generate the code file automatically
   drift_dev: ^2.35.3
 
   # Ejecuta los generadores de código en desarrollo
+  # this works with terminal
   build_runner: ^2.15.1
 
   flutter_lints: ^4.0.0
