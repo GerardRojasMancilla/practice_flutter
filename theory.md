@@ -105,3 +105,36 @@ Stream → suscribirte a un canal de noticias: recibes múltiples actualizacione
 * Un constructor normal construye el objeto directamente.
 
 * Un constructor factory ejecuta lógica y decide qué objeto devolver.
+
+* Cuando esta anidad un JSON
+```
+json
+├── id
+├── title
+└── rating
+    ├── rate
+    └── count
+por ende
+json['rating']
+devuelve:
+{
+  "rate": 4.8,
+  "count": 120
+}
+que es otro mapa (Map).
+```
+
+* Se vera mucho en las conversiones de Json
+```
+String
+bool
+List
+Map<String, dynamic>
+
+(json['id'] as num).toInt()
+
+(json['price'] as num).toDouble()
+
+tambien como hay un required se usara el ?? a parte del variable? que puede aceptar o no null
+```
+
