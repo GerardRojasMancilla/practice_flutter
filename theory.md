@@ -90,7 +90,7 @@ dev_dependencies:
 * Regla clave: domain es el núcleo; no importa http, drift ni widgets de Flutter, y fija el estándar para que las demás capas se adapten después.
 
 # Data
-models -> datasources -> repositories
+models -> datasources(remote -> app_database) -> repositories
 
 # Control of erros in DB
 
