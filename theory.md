@@ -101,3 +101,7 @@ Future → pedir una pizza: la recibes una sola vez.
 
 Stream → suscribirte a un canal de noticias: recibes múltiples actualizaciones continuamente.
 
+
+* Un constructor normal construye el objeto directamente.
+
+* Un constructor factory ejecuta lógica y decide qué objeto devolver.
