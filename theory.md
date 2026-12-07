@@ -1,3 +1,4 @@
+´´´
 lib/
 ├── main.dart
 ├── domain/
@@ -23,3 +24,5 @@ lib/
         ├── home_page.dart
         ├── user_list_page.dart
         └── new_user_page.dart
+
+´´´
