@@ -80,7 +80,10 @@ dev_dependencies:
 * Así que sí: domain fija el estándar de cómo se llaman las cosas, data mete la lógica con @override y presentation solo consume ese estándar.
 * Future = one asynchronous result
 * Stream = many asynchronous results over time
+
 Una analogía rápida:
+
 Future → pedir una pizza: la recibes una sola vez.
+
 Stream → suscribirte a un canal de noticias: recibes múltiples actualizaciones continuamente.
 
