@@ -76,6 +76,14 @@ dev_dependencies:
   flutter_lints: ^4.0.0
 ```
 
+#Domain
+*entities (ProductEntity): Define qué campos tiene el objeto que tu app va a manejar (id, title, price, description, category, image, ratingRate, ratingCount, isFavorite), sin importar si luego viene de una API o de Drift.
+
+*repositories (ProductRepository): Define la interfaz/contrato con los nombres de las operaciones (CRUD, filtros como categoría, sincronización), sus parámetros y tipos de retorno (Future / Stream), sin lógica interna.
+
+*Regla clave: domain es el núcleo; no importa http, drift ni widgets de Flutter, y fija el estándar para que las demás capas se adapten después.
+
+
 # Others:
 * Así que sí: domain fija el estándar de cómo se llaman las cosas, data mete la lógica con @override y presentation solo consume ese estándar.
 * Future = one asynchronous result
