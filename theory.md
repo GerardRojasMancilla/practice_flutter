@@ -205,3 +205,14 @@ Future<List<Movie>> getListMovies() async {
     ).toList();
   }
 ```
+
+
+```
+Mira un JSON real de respuesta de la API
+Cuando consultes el endpoint que te den en el examen (en el navegador, Postman, Thunder Client o imprimiendo result.body),
+fíjate en cómo vienen los campos:
+
+Si el campo ya trae https://... completo, no necesitas concatenar ninguna URL base; lo usas directo.
+
+Si solo trae una ruta como "/abc123.jpg" o "uploads/foto.png", busca en la documentación de esa API (o en el enunciado) cuál es su prefijo/base de imágenes, o fíjate si el profesor ya puso esa base en otro ejemplo.
+```
