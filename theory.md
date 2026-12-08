@@ -47,6 +47,14 @@ lib/
 │   └── http_helper.dart        # Peticiones HTTP a la API de películas
 └── main.dart                 # Punto de entrada, tema y arranque de la app
 ```
+```
+Orden de construcción paso a paso
+lib/models/movie.dart $\leftarrow$ empezamos aquí
+lib/utils/http_helper.dart
+lib/utils/database.dart (y generamos database.g.dart con build_runner)
+lib/UI/movie_list.dart y lib/UI/movie_detail.dart
+lib/main.dart
+```
 
 # DEPENDENCIAS
 ```
