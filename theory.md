@@ -37,16 +37,15 @@ lib/
 ```
 lib/
 ├── models/
-│   └── cat_breed.dart          # Modelo de raza para /v1/breeds
+│   └── movie.dart              # Modelo de datos (fromJson / campos de la película)
 ├── UI/
-│   ├── home_page.dart        # Imagen aleatoria (/v1/images/search) + Show y Favorites
-│   ├── breeds_page.dart        # Razas + Slider solo lectura + guardar en Drift
-│   └── favorites_page.dart   # Favoritos en Drift + borrar con ícono o swipe
+│   ├── movie_list.dart         # Listado con ListView.builder, scroll/carga y botón de favorito
+│   └── movie_detail.dart       # Vista de detalle de la película seleccionada
 ├── utils/
-│   ├── database.dart           # Tabla FavoriteCats + consultas con Drift
-│   ├── database.g.dart         # Generado con build_runner
-│   └── http_helper.dart        # Llamadas HTTP a TheCatAPI
-└── main.dart                 # Arranca la app y crea AppDatabase
+│   ├── database.dart           # Tabla con Drift + operaciones CRUD + part 'database.g.dart'
+│   ├── database.g.dart         # Generado automáticamente con build_runner
+│   └── http_helper.dart        # Peticiones HTTP a la API de películas
+└── main.dart                 # Punto de entrada, tema y arranque de la app
 ```
 
 # DEPENDENCIAS
