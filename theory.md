@@ -170,3 +170,28 @@ Map<String, dynamic>
 tambien como hay un required se usara el ?? a parte del variable? que puede aceptar o no null
 ```
 
+```
+Ese movies (en minúscula) que aparece en database.g.dart es un getter generado automáticamente por Drift que representa a la tabla movies en la base de datos para que puedas consultarla, insertar en ella o borrar filas de ella.
+
+Future<List<Movie>> getListMovies() async {
+    //select aqui le dice consultar los regristos de la tabla movies
+    //ese movies va en minuscula pq el .g lo crea
+    // el select es equivalente a SELECT * FROM movies
+    // se pone le .get para ejecutar la sonsulta y retornar los valores
+    final rows = await select(movies).get();
+    //map() de una lista (el que estás viendo)
+    //Por cada elemento de la lista, ejecuta esta función y devuelve algo nuevo
+    return rows.map(
+          (row) => Movie(
+            id: row.id,
+            title: row.title,
+            popularity: row.popularity,
+            posterPath: row.posterPath,
+            overview: row.overview,
+            releaseDate: row.releaseDate,
+            isFavorite: row.isFavorite,
+          ),
+//convierte el resultado de .map(...) en una List<Movie> real, que es lo que promete devolver getListMovies().
+    ).toList();
+  }
+```
