@@ -54,6 +54,12 @@ lib/utils/http_helper.dart
 lib/utils/database.dart (y generamos database.g.dart con build_runner)
 lib/UI/movie_list.dart y lib/UI/movie_detail.dart
 lib/main.dart
+
+
+En lo que es lib/UI/movie_list.dart y lib/UI/movie_detail.dart Esta pantalla es donde finalmente
+se unen HttpHelper (para traer las próximas películas desde la API)
+y AppDatabase (para consultar/guardar/quitar favoritos en Drift y ver o alternar el estado de cada película).
+
 ```
 
 # DEPENDENCIAS
