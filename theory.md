@@ -173,7 +173,9 @@ tambien como hay un required se usara el ?? a parte del variable? que puede acep
 * Conversion de las tablas cuadno se usa DRIFt donde se pasa de Movies a movies 
 
 ```
-Ese movies (en minúscula) que aparece en database.g.dart es un getter generado automáticamente por Drift que representa a la tabla movies en la base de datos para que puedas consultarla, insertar en ella o borrar filas de ella.
+Ese movies (en minúscula) que aparece en database.g.dart es un getter generado automáticamente por Drift
+que representa a la tabla movies en la base de datos
+para que puedas consultarla, insertar en ella o borrar filas de ella.
 
 Future<List<Movie>> getListMovies() async {
     //select aqui le dice consultar los regristos de la tabla movies
