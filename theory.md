@@ -36,14 +36,17 @@ lib/
 # ARQUITECTURA DE CARPETAS SIMPLIFICADAS
 ```
 lib/
-├── database/
-│   ├── database.dart       # Tabla FavoriteCats + consultas con Drift
-│   └── database.g.dart     # Generado con build_runner
-├── ui/
-│   ├── home_page.dart        # Imagen aleatoria (/v1/images/search) + acceso a Show y Favorites
-│   ├── breeds_page.dart      # Lista de razas (/v1/breeds) + Slider solo lectura + guardar favorito
-│   └── favorites_page.dart   # Gatos en Drift + borrar con ícono o swipe
-└── main.dart                 # Instancia de AppDatabase, tema Material Design y ruta inicial
+├── models/
+│   └── cat_breed.dart          # Modelo de raza para /v1/breeds
+├── UI/
+│   ├── home_page.dart        # Imagen aleatoria (/v1/images/search) + Show y Favorites
+│   ├── breeds_page.dart        # Razas + Slider solo lectura + guardar en Drift
+│   └── favorites_page.dart   # Favoritos en Drift + borrar con ícono o swipe
+├── utils/
+│   ├── database.dart           # Tabla FavoriteCats + consultas con Drift
+│   ├── database.g.dart         # Generado con build_runner
+│   └── http_helper.dart        # Llamadas HTTP a TheCatAPI
+└── main.dart                 # Arranca la app y crea AppDatabase
 ```
 
 # DEPENDENCIAS
