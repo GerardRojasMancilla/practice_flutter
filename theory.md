@@ -33,6 +33,18 @@ lib/
 
 ```
 
+# ARQUITECTURA DE CARPETAS SIMPLIFICADAS
+
+lib/
+├── database/
+│   ├── database.dart       # Tabla FavoriteCats + consultas con Drift
+│   └── database.g.dart     # Generado con build_runner
+├── ui/
+│   ├── home_page.dart        # Imagen aleatoria (/v1/images/search) + acceso a Show y Favorites
+│   ├── breeds_page.dart      # Lista de razas (/v1/breeds) + Slider solo lectura + guardar favorito
+│   └── favorites_page.dart   # Gatos en Drift + borrar con ícono o swipe
+└── main.dart                 # Instancia de AppDatabase, tema Material Design y ruta inicial
+
 
 # DEPENDENCIAS
 ```
