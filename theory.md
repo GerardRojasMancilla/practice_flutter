@@ -120,6 +120,13 @@ dev_dependencies:
 # Data
 models -> datasources(remote -> app_database) -> repositories
 
+# Instancia de DB
+FavoriteList y MovieDetail NO crean una instancia nueva: ambos tienen final AppDatabase db; 
+
+en su widget y required this.db en su 
+
+constructor. Eso significa que reciben la base de datos ya creada desde afuera (widget.db).
+
 # Control of erros in DB
 
 El delete me ayuda a que si hubo una creacion anterior o se haya roto, elimine la version anterior y me genera uno nuevo 
